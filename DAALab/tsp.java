@@ -18,7 +18,7 @@ class tsp {
 
         for (int v = 0; v < n; v++) {
             if ((mask & (1 << v)) == 0) {
-                int c = cost[u][v] + tsp(mask | (1 << v), v);
+                int c = cost[u][v] + Tsp(mask | (1 << v), v);
 
                 if (c < dp[mask][u]) {
                     dp[mask][u] = c;

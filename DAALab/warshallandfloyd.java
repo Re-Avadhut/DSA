@@ -24,7 +24,7 @@ class floydWarshall {
                 else
                     System.out.print(dist[i][j] + "\t");
             }
-            System.out.println();
+            System.out.println("\n");
         }
     }
 

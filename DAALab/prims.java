@@ -2,8 +2,6 @@ package DAALab;
 
 import java.util.*;
 
-import java.util.*;
-
 class prims {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -24,9 +22,9 @@ class prims {
         for (int k = 0; k < n; k++) {
             int u = -1;
 
-            for (int i = 0; i < n; i++)
-                if (!visited[i] && (u == -1 || key[i] < key[u]))
-                    u = i;
+            for (int v = 0; v < n; v++)
+                if (!visited[v] && (u == -1 || key[v] < key[u]))
+                    u = v;
 
             if (u == -1 || key[u] == 99999)
                 break;
